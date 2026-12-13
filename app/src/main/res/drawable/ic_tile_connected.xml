@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Filled crescent moon (Connected state) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.83,2.5 A9.5,9.5 0 1,0 21.5,12.17 A7.0,7.0 0 0,1 11.83,2.5 Z" />
+    <!-- Top-right plus sign -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M19,2h2v2h2v2h-2v2h-2V6h-2V4h2V2z" />
+</vector>

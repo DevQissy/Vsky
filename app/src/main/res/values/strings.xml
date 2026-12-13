@@ -1,0 +1,265 @@
+<resources>
+    <!-- App & Brand -->
+    <string name="app_name">V sky</string>
+    <string name="brand_name">V sky</string>
+    <string name="brand_tagline">Powerful - Stable - Free</string>
+
+    <!-- Screen Headers -->
+    <string name="header_connection">Connection</string>
+    <string name="header_configs">Configs</string>
+    <string name="header_dns">DNS</string>
+    <string name="header_settings">Settings</string>
+    <string name="header_logs">System Logs</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_connect">Connect</string>
+    <string name="nav_configs">Configs</string>
+    <string name="nav_dns_guard">DNS Guard</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_system_logs">System Logs</string>
+    <string name="drawer_credit_prefix" translatable="false">Created by: </string>
+    <string name="drawer_credit_author">Dev Qissy</string>
+    <string name="drawer_credit_github">Git hub</string>
+    <string name="drawer_telemetry_format">DPI: %1$s  |  MTU: %2$d</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_dns_guard_status">DNS Guard Status</string>
+
+    <!-- Home Screen & Moon Switch -->
+    <string name="mode_exclusive">Exclusive</string>
+    <string name="mode_free">Free</string>
+    <string name="status_connected_format">CONNECTED  //  %1$s</string>
+    <string name="status_connecting">CONNECTING...</string>
+    <string name="status_switching">SWITCHING...</string>
+    <string name="status_error">ERROR</string>
+    <string name="status_standby">STANDBY  //  READY</string>
+    <string name="telemetry_down">↓ DOWN</string>
+    <string name="telemetry_up">↑ UP</string>
+    <string name="telemetry_ping">PING</string>
+    <string name="telemetry_url_test">URL_TEST</string>
+    <string name="telemetry_standby_format">R:%1$d/3</string>
+    <string name="ping_err">ERR</string>
+    <string name="ping_unknown">--</string>
+    <string name="ping_ms_format">%1$dms</string>
+    <string name="switch_cue_up">UP</string>
+    <string name="switch_cue_retry">RETRY</string>
+    <string name="switch_cue_on">ON</string>
+    <string name="switch_cue_sync">SYNC</string>
+    <string name="cd_moon_switch">Moon Slide Switch</string>
+    <string name="cd_real_ping_test">Real Ping Test</string>
+    <string name="dialog_isp_notice_title">No Miracles Here!</string>
+    <string name="dialog_isp_notice_message">As long as an ISP provides poor-quality internet to its users, no intermediary service can increase your speed or improve your connection quality.</string>
+    <string name="checkbox_dont_show_again">Don\'t show again</string>
+    <string name="action_got_it">Got it</string>
+
+    <!-- Configs Screen -->
+    <string name="filter_all">All</string>
+    <string name="filter_protocol_count">%1$s (%2$d)</string>
+    <string name="ping_batch_progress">Real ping test: %1$d of %2$d</string>
+    <string name="sub_usage_format">%1$s / %2$s</string>
+    <string name="action_refresh_all">Refresh All</string>
+    <string name="configs_empty_title">No configs found</string>
+    <string name="configs_empty_subtitle">Full support for VLESS (Reality/XHTTP/WS/gRPC), VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, SOCKS5, HTTP, and JSON</string>
+    <string name="action_add_config">Add Config</string>
+    <string name="dialog_add_config_title">Add Config</string>
+    <string name="dialog_add_sub_title">Add Subscription Link</string>
+    <string name="chip_config_json">Config / JSON</string>
+    <string name="chip_subscription_link">Subscription</string>
+    <string name="hint_config_input">vless://  vmess://  trojan://  ss://  hy2:// ...</string>
+    <string name="label_sub_name">Subscription Name</string>
+    <string name="label_sub_url">Subscription URL (https://...)</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_from_clipboard">Clipboard</string>
+    <string name="action_fetch">Fetch</string>
+    <string name="action_add">Add</string>
+    <string name="dialog_ping_title">Ping Test</string>
+    <string name="dialog_ping_confirm">Test all existing configs?</string>
+    <string name="checkbox_delete_invalid">Delete invalid configs</string>
+    <string name="action_yes">Yes</string>
+    <string name="action_no">No</string>
+    <string name="ping_failed_short">Fail</string>
+    <string name="ping_testing_short">...</string>
+    <string name="badge_dpi">DPI</string>
+    <string name="meta_jitter_format">±%1$dms</string>
+    <string name="meta_tcp_format">TCP %1$dms</string>
+    <string name="cd_ping_test">Ping Test</string>
+    <string name="cd_auto_switch">Auto Switch</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_delete_sub">Delete Subscription</string>
+    <string name="cd_copy">Copy</string>
+    <string name="cd_delete">Delete</string>
+
+    <!-- DNS Guard Screen -->
+    <string name="dns_status_clean">Clean &amp; Safe</string>
+    <string name="dns_status_poisoned">Poisoned DNS (Fake IP Injection)</string>
+    <string name="dns_status_hijacked">Hijacked / Mismatched DNS</string>
+    <string name="dns_status_blocked">Blocked or No Response</string>
+    <string name="dns_status_unknown">Not Scanned</string>
+    <string name="dns_summary_default">Tap DNS Scan to check network DNS health.</string>
+    <string name="dns_summary_poisoned">%1$d domains have poisoned DNS. Enabling DoH + FakeDNS is recommended.</string>
+    <string name="dns_summary_hijacked">%1$d domains returned hijacked/mismatched IPs. Use encrypted DNS Guard.</string>
+    <string name="dns_summary_blocked">Standard DNS (UDP 53) is restricted. Use DoH or FakeDNS.</string>
+    <string name="dns_summary_clean">Network DNS is clean and no poisoning was detected.</string>
+    <string name="dns_summary_unknown">Scan did not complete.</string>
+    <string name="dns_active_system">Current network DNS: %1$s</string>
+    <string name="dns_scanning">Scanning...</string>
+    <string name="dns_action_scan">DNS Scan</string>
+    <string name="dns_action_auto_fix">Auto-Fix</string>
+    <string name="dns_domain_results_title">Domain Comparison (Network DNS vs Clean DoH)</string>
+    <string name="dns_engine_title">Anti-Poisoning DNS Engine</string>
+    <string name="dns_toggle_guard_title">Active DNS Guard</string>
+    <string name="dns_toggle_guard_sub">Route all DNS queries through an encrypted resolver</string>
+    <string name="dns_toggle_fakedns_title">FakeDNS (Zero Leak &amp; Zero DNS Latency)</string>
+    <string name="dns_toggle_fakedns_sub">Assign virtual tunnel IPs — similar to NPV Tunnel</string>
+    <string name="dns_toggle_preresolve_title">Clean Server Resolution Before Connect (Bootstrap DoH)</string>
+    <string name="dns_toggle_preresolve_sub">Prevent connecting to poisoned server IPs during startup and ping</string>
+    <string name="dns_toggle_udp53_title">Block UDP 53 Leaks</string>
+    <string name="dns_toggle_udp53_sub">Intercept all port 53 traffic and route to encrypted dns-out</string>
+    <string name="dns_mode_label">DNS Mode</string>
+    <string name="dns_mode_doh">DoH (Encrypted HTTPS)</string>
+    <string name="dns_mode_dot">DoT (TLS Port 853)</string>
+    <string name="dns_mode_plain_clean">Direct Clean DNS</string>
+    <string name="dns_mode_system">System DNS</string>
+    <string name="dns_presets_title">Clean DoH Providers</string>
+    <string name="dns_preset_latency"> (%1$dms)</string>
+    <string name="dns_preset_offline"> (Offline)</string>
+    <string name="dns_custom_doh_label">Custom DoH URL (https://.../dns-query)</string>
+    <string name="dns_save_custom_doh">Save Custom DoH</string>
+    <string name="dns_system_row">System (%1$dms): %2$s</string>
+    <string name="dns_doh_row">Clean DoH (%1$dms): %2$s</string>
+    <string name="dns_no_response">No response</string>
+    <string name="dns_preset_desc_cloudflare">Fast and resilient against DNS poisoning</string>
+    <string name="dns_preset_desc_google">Stable with direct IP bootstrap support</string>
+    <string name="dns_preset_desc_quad9">High security and malware filtering</string>
+    <string name="dns_preset_desc_adguard">Clean resolver with ad &amp; tracker blocking</string>
+    <string name="dns_preset_desc_cloudflare_sec">Malware protection and anti-poisoning DNS</string>
+    <string name="dns_preset_desc_alidns">Fast fallback when Cloudflare/Google are limited</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_language_title">App Language</string>
+    <string name="settings_language_subtitle">Follows phone language by default. Your selection here takes priority.</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_persian" translatable="false">فارسی</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">简体中文</string>
+    <string name="language_hindi" translatable="false">हिन्दी</string>
+    <string name="language_arabic" translatable="false">العربية</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="settings_hotspot_title">Hotspot VPN Sharing</string>
+    <string name="settings_hotspot_toggle_title">Share Active Config over Hotspot (LAN Proxy)</string>
+    <string name="settings_hotspot_toggle_sub">Allows devices connected to your hotspot to route traffic through the active VPN config</string>
+    <string name="settings_hotspot_http_format">HTTP Proxy: %1$s:%2$d</string>
+    <string name="settings_hotspot_socks_format">SOCKS5 Proxy: %1$s:%2$d</string>
+    <string name="settings_hotspot_guide">On the connected device, open Wi-Fi Proxy settings (Manual) and enter the IP and HTTP port above.</string>
+    <string name="msg_hotspot_enabled">Hotspot VPN sharing enabled</string>
+    <string name="msg_hotspot_disabled">Hotspot VPN sharing disabled</string>
+    <string name="msg_hotspot_copied">Hotspot proxy address copied</string>
+    <string name="settings_network_engine_title">High-Speed &amp; Restricted Network Engine</string>
+    <string name="settings_speed_opt_title">Speed Optimization (TFO + KeepAlive + IPv4)</string>
+    <string name="settings_speed_opt_sub">Lower TCP handshake latency and avoid stalled carrier IPv6 routes</string>
+    <string name="settings_quic_title">Block QUIC (UDP 443)</string>
+    <string name="settings_quic_sub">Fix slow video and browser loading on UDP-throttled networks</string>
+    <string name="settings_udp_noise_title">UDP Noise (WireGuard Stability)</string>
+    <string name="settings_udp_noise_sub">Inject random padding packets to improve WireGuard stability on restricted networks</string>
+    <string name="settings_network_failover_title">Auto-Switch on Network Change</string>
+    <string name="settings_network_failover_sub">Re-verify and switch to the best server when moving between Wi-Fi and 4G/5G</string>
+    <string name="settings_double_ping_title">Dual-Sample Ping &amp; Jitter Stability</string>
+    <string name="settings_double_ping_sub">Filter unstable servers and rank by composite quality score</string>
+    <string name="settings_fragment_label">TLS Fragment Mode (Restricted Networks)</string>
+    <string name="dpi_mode_auto">Smart Auto (Recommended)</string>
+    <string name="dpi_mode_off">Off (Direct)</string>
+    <string name="dpi_mode_balanced">Balanced (50-100)</string>
+    <string name="dpi_mode_aggressive">Aggressive (10-20)</string>
+    <string name="dpi_mode_extreme">Strict Network (1-3)</string>
+    <string name="dpi_mode_custom">Custom</string>
+    <string name="settings_fragment_length">Length</string>
+    <string name="settings_fragment_interval">Interval (ms)</string>
+    <string name="settings_mtu_label">TUN Interface MTU (1280 recommended for mobile networks)</string>
+    <string name="settings_mtu_1280">1280 (Mobile)</string>
+    <string name="settings_mtu_1400">1400 (Balanced)</string>
+    <string name="settings_mtu_1500">1500 (Standard)</string>
+    <string name="settings_mux_title">Multiplexing (Mux + XUDP)</string>
+    <string name="settings_mux_sub">Reduce latency on concurrent connections</string>
+    <string name="settings_allow_insecure_title">Allow Insecure Certificates</string>
+    <string name="settings_allow_insecure_sub">For servers using self-signed TLS certificates</string>
+    <string name="settings_cdn_title">Cloudflare Clean IP Scanner (CDN Configs)</string>
+    <string name="settings_cdn_toggle_title">Auto-Inject Clean IP for Cloudflare Configs</string>
+    <string name="settings_cdn_toggle_sub">Applies only to Cloudflare CDN configs; direct servers stay unchanged</string>
+    <string name="settings_cdn_active_ip">Active Clean IP</string>
+    <string name="action_save">Save</string>
+    <string name="settings_cdn_scanning">Scanning (%1$d/%2$d)...</string>
+    <string name="settings_cdn_scan_btn">Scan Clean IP on Current Network</string>
+    <string name="settings_routing_title">Routing &amp; Split Tunneling</string>
+    <string name="settings_bypass_lan_title">Bypass Local Network (Bypass LAN)</string>
+    <string name="settings_bypass_lan_sub">Private addresses (192.168.x.x, 10.x.x.x) bypass the VPN tunnel</string>
+    <string name="settings_bypass_domestic_title">Bypass Domestic Sites &amp; Local Services</string>
+    <string name="settings_bypass_domestic_sub">Direct access for local banking, domestic apps, and regional domains</string>
+    <string name="split_mode_all">All Apps</string>
+    <string name="split_mode_bypass">Bypass Selected Apps</string>
+    <string name="split_mode_only">Only Selected Apps</string>
+    <string name="settings_select_apps">Select Apps (%1$d)</string>
+    <string name="header_select_apps">Select Apps</string>
+    <string name="hint_search_apps">Search app name or package...</string>
+    <string name="apps_empty_search">No matching apps found</string>
+    <string name="apps_selected_count">%1$d selected</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="settings_ping_title">Real Ping Settings (URL Test)</string>
+    <string name="settings_ping_url_label">Real Ping Test URL</string>
+
+    <!-- System Logs Screen -->
+    <string name="logs_empty">No logs yet</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+
+    <!-- User Messages / Snackbars -->
+    <string name="msg_no_valid_config">No valid configs detected</string>
+    <string name="msg_configs_added">%1$d configs added</string>
+    <string name="msg_no_configs_to_check">No configs to check</string>
+    <string name="msg_invalid_removed">%1$d invalid configs removed (%2$d alive)</string>
+    <string name="msg_all_configs_valid">All %1$d configs are valid and reachable</string>
+    <string name="msg_dead_removed">%1$d unreachable configs removed</string>
+    <string name="msg_no_dead_configs">No unreachable configs to remove</string>
+    <string name="msg_dup_removed">%1$d duplicate configs removed</string>
+    <string name="msg_no_dup_configs">No duplicate configs found</string>
+    <string name="msg_enter_sub_url">Enter a subscription URL</string>
+    <string name="sub_default_name">New Subscription</string>
+    <string name="msg_sub_updated">%1$d configs updated from %2$s</string>
+    <string name="msg_sub_error">Subscription update failed: %1$s</string>
+    <string name="msg_no_subs">No subscriptions saved</string>
+    <string name="msg_all_subs_updated">Subscriptions updated (%1$d configs)</string>
+    <string name="msg_sub_deleted">Subscription deleted</string>
+    <string name="msg_no_configs_to_test">No configs to test</string>
+    <string name="msg_ping_done">Ping test complete: %1$d alive</string>
+    <string name="msg_clean_ip_selected">Clean IP selected: %1$s (%2$dms)</string>
+    <string name="msg_no_clean_ip">No clean IP found; try again</string>
+    <string name="msg_clean_ip_saved">Cloudflare Clean IP saved: %1$s</string>
+    <string name="msg_select_config_first">Add or select a config first</string>
+    <string name="msg_select_or_free">Add/select a config or switch to Free mode</string>
+    <string name="msg_dns_autofix_applied">Anti-poisoning DNS protection applied</string>
+    <string name="msg_autoswitch_enabled">Auto-switch enabled</string>
+    <string name="msg_autoswitch_disabled">Auto-switch disabled</string>
+    <string name="msg_logs_cleared">Logs cleared</string>
+    <string name="msg_logs_copied">Logs copied</string>
+    <string name="msg_no_exclusive_configs">No exclusive configs available</string>
+    <string name="msg_best_server">Fastest server: %1$s (%2$dms)</string>
+    <string name="msg_no_healthy_config">No healthy config found</string>
+
+    <!-- VPN Service Errors & Notifications -->
+    <string name="vpn_err_no_exclusive">No exclusive configs available</string>
+    <string name="vpn_err_no_free_server">No working free server found on this network</string>
+    <string name="vpn_err_no_fallback_free">No fallback free server available</string>
+    <string name="vpn_err_no_healthy">No healthy config found</string>
+    <string name="vpn_err_tun_failed">Failed to establish TUN interface. Check VPN permission.</string>
+    <string name="vpn_err_unknown">Unknown connection error</string>
+    <string name="notif_testing_free">Testing free servers...</string>
+    <string name="notif_action_switch">Quick Switch</string>
+    <string name="notif_action_disconnect">Disconnect</string>
+    <string name="notif_channel_name">V sky VPN</string>
+    <string name="notif_channel_desc">V sky VPN connection status and tunnel speed</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_connected">Connected</string>
+    <string name="tile_connecting">Connecting...</string>
+    <string name="tile_disconnected">Disconnected</string>
+</resources>
