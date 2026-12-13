@@ -1,0 +1,49 @@
+V sky — Proprietary View-Only Source License (All Rights Reserved)
+Copyright (c) 2026 Dev Qissy (https://github.com/DevQissy)
+
+ALL RIGHTS RESERVED.
+
+1. Scope of Permitted Use (View-Only)
+   This repository is published strictly for public inspection ("view-only").
+   You are permitted solely to view and read the source code directly on GitHub.
+
+2. Strict Prohibitions
+   Except where expressly authorized in writing by the copyright holder (Dev Qissy),
+   you may NOT, in whole or in part, for commercial or non-commercial purposes:
+   a) Copy, reproduce, duplicate, download for reuse, or redistribute any source
+      code, algorithms, configuration logic, UI components, visual assets, icons,
+      animations, or documentation from this repository;
+   b) Imitate, adapt, reverse-adapt, or derive designs, architecture, or code
+      patterns ("pattern copying" / "code inspiration copying") from this project
+      to create competing, similar, or derivative applications or services;
+   c) Modify, merge, publish, sublicense, sell, rent, lease, or distribute
+      compiled binaries (APK/AAB) or modified builds based on this repository;
+   d) Remove, obscure, or alter any copyright, attribution, or legal notice
+      contained in this repository.
+
+   No license, express or implied, is granted under any copyright, trademark,
+   or patent right. Standard GitHub platform Terms of Service permitting repository
+   viewing do not grant any license to copy, imitate, modify, build, or
+   redistribute this software.
+
+3. Third-Party Components
+   This project references third-party libraries and typefaces (such as Xray-core /
+   AndroidLibXrayLite, Jetpack Compose, OkHttp, Gson, Changa One, and Vazirmatn).
+   Those third-party components remain the property of their respective authors
+   and are governed solely by their own licenses.
+
+4. Personal Project & Legal Disclaimer
+   This software is an independent personal project and is NOT developed to
+   violate or circumvent the laws, regulations, or policies of any country,
+   government, institution, organization, or association.
+
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY
+   CLAIM, DAMAGES, LEGAL ACTION, OR OTHER LIABILITY ARISING FROM THE USE OR
+   MISUSE OF THIS SOFTWARE OR ANY THIRD-PARTY CONFIGURATIONS OR SERVICES ACCESSED
+   THROUGH IT. USERS ARE SOLELY RESPONSIBLE FOR COMPLYING WITH ALL APPLICABLE
+   LOCAL, NATIONAL, AND INSTITUTIONAL LAWS AND MUST NOT USE THIS SOFTWARE WHERE
+   SUCH TOOLS ARE RESTRICTED OR PROHIBITED.
+
+For licensing inquiries or written permission requests, contact:
+https://github.com/DevQissy
