@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/banner.jpg" alt="V sky — قدرتمند، پایدار، رایگان" width="100%" />
+
 # V sky
 
 **قدرتمند · پایدار · رایگان**

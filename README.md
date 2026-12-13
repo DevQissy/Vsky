@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/banner.jpg" alt="V sky — Powerful, Stable, Free" width="100%" />
+
 # V sky
 
 **Powerful · Stable · Free**
